@@ -16,6 +16,16 @@ available observation per country and indicator.
    - Dataset: <https://ec.europa.eu/eurostat/databrowser/view/ilc_mddw03/default/table>
    - API: <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mddw03>
 
-The OECD Better Life Index safety dimension and the EU Agency for
-Fundamental Rights' violence-against-women survey were considered during
-the analysis but are not incorporated in the published result table.
+3. **OECD, How's Life? database, Safety domain**
+   (`DSD_HSL@DF_HSL_CWB`, version 1.1), the data behind the Better Life
+   Index safety dimension. Measures: homicides (deaths per 100,000
+   inhabitants) and not feeling safe at night (% of people aged 15+;
+   Gallup World Poll), total and women. Published as reference columns
+   only; not part of the composite score. No data for Cyprus, Malta or
+   Liechtenstein.
+   - Topic: <https://www.oecdbetterlifeindex.org/topics/safety/>
+   - API: <https://sdmx.oecd.org/public/rest/data/OECD.WISE.WDP,DSD_HSL@DF_HSL_CWB,1.1/all>
+
+The EU Agency for Fundamental Rights' violence-against-women survey was
+considered during the analysis but is not incorporated in the published
+result table.
