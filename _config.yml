@@ -1,0 +1,8 @@
+title: World Analysis
+description: Public-facing articles and publication-ready results from World Analysis.
+baseurl: /world-analysis-artefacts
+url: https://llaagg.github.io
+markdown: kramdown
+permalink: pretty
+exclude:
+  - AGENTS.md

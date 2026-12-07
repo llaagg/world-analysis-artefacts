@@ -30,9 +30,10 @@ data, live here:**
 ```
 <region>/
 └── <subject>/
+    ├── article.md  # full article rendered on the website
     ├── sources.md  # cited data sources (org, dataset, URL, access date)
     ├── results/    # final result tables (csv/md) with short descriptions
-    └── README.md   # summary linking to sources and result tables
+    └── README.md   # concise repository summary linking to the article
 ```
 
 - Mirror the complete region/subject path used in `world-analysis` exactly.
@@ -40,8 +41,11 @@ data, live here:**
   `north-america`, `south-america`, `oceania`, or `global` for worldwide or
   cross-regional analyses.
 - Keep each publication under its subject folder inside the region folder.
-- Each `README.md` should be a concise, readable summary suitable for a
-  general audience browsing the GitHub Pages site — not raw analysis notes.
+- Each `article.md` should be a readable, public-facing article with YAML
+  front matter setting `layout: article`, `title`, `description`, `region`,
+  and `date`. The site index lists these article pages automatically.
+- Each `README.md` should be a concise summary linking to its article, sources,
+  and result tables.
 - Result tables should each have a one- or two-sentence description of what
   they show and how they were derived (high-level, not full methodology).
 
@@ -52,5 +56,5 @@ data, live here:**
 - Keep language public-facing: no internal shorthand, no unresolved TODOs.
 - Preserve source attribution for every figure/table pulled from
   `world-analysis`.
-- This repo should build cleanly as a GitHub Pages site (plain Markdown is
-  sufficient; no build step required unless one is explicitly set up).
+- GitHub Pages is built and deployed by `.github/workflows/pages.yml`; set the
+  repository's Pages source to **GitHub Actions** to publish updates.
