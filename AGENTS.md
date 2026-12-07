@@ -28,13 +28,18 @@ data, live here:**
 ## Folder structure
 
 ```
-<country-or-org-name>/
-├── sources.md      # list of cited data sources (org, dataset, URL, access date)
-├── results/        # final result tables (csv/md) with short descriptions
-└── README.md       # summary of findings, linking to sources and result tables
+<region>/
+└── <subject>/
+    ├── sources.md  # cited data sources (org, dataset, URL, access date)
+    ├── results/    # final result tables (csv/md) with short descriptions
+    └── README.md   # summary linking to sources and result tables
 ```
 
-- Mirror the folder name used in `world-analysis` exactly.
+- Mirror the complete region/subject path used in `world-analysis` exactly.
+- Use lowercase, hyphenated region names such as `europe`, `asia`, `africa`,
+  `north-america`, `south-america`, `oceania`, or `global` for worldwide or
+  cross-regional analyses.
+- Keep each publication under its subject folder inside the region folder.
 - Each `README.md` should be a concise, readable summary suitable for a
   general audience browsing the GitHub Pages site — not raw analysis notes.
 - Result tables should each have a one- or two-sentence description of what
