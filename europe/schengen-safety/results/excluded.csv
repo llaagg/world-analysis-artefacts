@@ -1,0 +1,8 @@
+country,country_code,year_window,missing_indicators
+Cyprus,CY,2024-2025,burglary
+Hungary,HU,2024-2025,sexual_assault;burglary
+Iceland,IS,2024-2025,perceived_crime_violence
+Italy,IT,2024-2025,rape;sexual_assault
+Liechtenstein,LI,2024-2025,sexual_assault;burglary;perceived_crime_violence
+Luxembourg,LU,2024-2025,sexual_assault;robbery;burglary
+Norway,NO,2024-2025,burglary
