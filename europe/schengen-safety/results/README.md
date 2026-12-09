@@ -19,5 +19,28 @@ A `missing` status means that year is on the source time axis but has no
 value. `used_in_current_ranking` marks the cell selected for
 `safety-ranking.csv`.
 
+`three-step-ranking.csv` splits the single composite score above into
+three separately min-max-normalised indicators, grouping only the source
+indicators that share a data-collection methodology, instead of blending
+all six into one number:
+
+- **Step 1 — Common Group** (`step1_common_group_*`): homicide, robbery,
+  burglary. Same Eurostat `crim_off_cat`/ICCS source; the most
+  cross-nationally comparable legal categories.
+- **Step 2 — Rape + sexual assault** (`step2_rape_sexual_assault_*`): same
+  source, but the least legally-comparable categories — consent-based vs.
+  force-based definitions and incident-counting rules differ by country
+  and change over time (e.g. Sweden 2018, Poland 2025). Read as recorded
+  reporting intensity, not a directly comparable incidence ranking.
+- **Step 3 — Perception** (`step3_perception_*`): the EU-SILC household
+  crime/violence/vandalism measure, a survey-based perception indicator
+  that is methodologically unrelated to the police-recorded indicators in
+  Steps 1–2.
+
+Each step's rank and score (0 = safest/best, 1 = least safe/worst) is
+independent — a country's scores are not meant to be summed across steps.
+Produced by `scripts/three_step_ranking.py` from the same `results.csv`
+snapshot as `safety-ranking.csv`.
+
 See the [article](../article.md) and [sources](../sources.md) for
 interpretation and caveats.

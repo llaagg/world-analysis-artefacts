@@ -9,5 +9,6 @@ the Eurostat-based score.
 
 Read the [full article](article.md), browse the
 [ranked result table](results/safety-ranking.csv), the
+[three-step methodology split](results/three-step-ranking.csv), the
 [year-by-year series](results/timeseries.csv), or review the
 [source citations](sources.md).

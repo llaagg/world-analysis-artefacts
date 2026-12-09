@@ -34,6 +34,32 @@ The ranking uses the latest police-recorded crime observation inside 2024–2025
 
 The composite score uses Eurostat data only. OECD safety indicators are reported alongside it as reference columns (see below) but do not affect the score or the ranks. The EU Agency for Fundamental Rights' violence-against-women survey was considered during the analysis but is not included in the score or result table.
 
+## A three-step alternative: separating indicators by methodology
+
+The single composite score above blends indicators with very different
+cross-country comparability into one number. As an alternative read,
+[`results/three-step-ranking.csv`](results/three-step-ranking.csv) splits
+the same six source indicators into three independently normalised rankings
+(0 = safest/best, 1 = least safe/worst within each step), grouping only
+indicators that share a data-collection methodology:
+
+- **Step 1 — Common Group:** homicide, robbery, burglary — the same
+  Eurostat ICCS source, and the most cross-nationally comparable legal
+  categories.
+- **Step 2 — Rape + sexual assault:** same source, but the least
+  comparable categories, since consent-based vs. force-based legal
+  definitions and incident-counting rules differ by country and change
+  over time (Sweden's 2018 law change, Poland's 2025 amendment). Read as
+  recorded reporting intensity, not a directly comparable incidence rank.
+- **Step 3 — Perception:** the EU-SILC household crime/violence/vandalism
+  measure — a survey-based perception indicator, methodologically
+  unrelated to the police-recorded indicators above.
+
+Scores are not combined across steps. Poland and Lithuania rank in the
+top four in all three steps. Sweden ranks 19th on the Common Group, 23rd
+on rape + sexual assault, and 15th on perception. Greece ranks 6th on the
+Common Group, 5th on rape + sexual assault, and 23rd on perception.
+
 ## OECD reference indicators
 
 The result table also includes three indicators from the OECD "How's Life?" database, which underlies the Better Life Index safety dimension: the homicide rate (deaths per 100,000 inhabitants, from health statistics, so it differs from police-recorded homicide), and the share of people aged 15 and over who do not feel safe walking alone at night, for everyone and for women. Only 2024–2025 observations are used. Malta has no OECD safety data. Croatia, Romania, Switzerland, Greece, Bulgaria, Portugal, Germany, Denmark, Belgium, and France have a 2025 night-safety figure but no OECD homicide figure inside that window.
